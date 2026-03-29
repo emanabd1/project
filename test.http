@@ -1,0 +1,29 @@
+GET http://localhost:3000/games
+
+###n
+POST http://localhost:3000/games
+Content-Type: application/json
+
+{
+  "name": "subway surfers",
+  "price": 76
+}
+
+
+###n
+PUT  http://localhost:3000/games/4
+Content-Type: application/json
+
+{
+  "name": "candy crush",
+  "price": 76
+}
+
+
+
+###n
+DELETE http://localhost:3000/games/
+Content-Type: application/json
+
+
+
